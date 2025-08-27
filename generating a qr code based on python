@@ -1,0 +1,6 @@
+import qrcode
+qr=qrcode.make("my qrcode")
+data="https://www.youtube.com/"
+qr=qrcode.make(data)
+qr.save("krishna surya sai.png")
+qr.show()
